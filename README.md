@@ -1,8 +1,5 @@
-# GeoSnap-Online-Safety-Game
-An interactive Unity game teaching online safety and digital privacy to preteens.
 # GeoSnap: An Interactive Online Safety Education Game
-
-**An educational Unity game designed to help preteens recognize online privacy risks, deceptive advertisements, and unsafe digital interactions.**
+An interactive Unity game teaching online safety and digital privacy to preteens.
 
 ## Overview
 
